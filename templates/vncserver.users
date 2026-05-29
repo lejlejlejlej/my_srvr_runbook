@@ -1,0 +1,7 @@
+# Configuration starting point. Replace usernames and display numbers before use.
+:1=user01
+:2=user02
+:3=user03
+:11=student01
+:12=student02
+:13=student03
